@@ -4,5 +4,5 @@ AirBnB is clearly no longer just a way to earn extra money when you have a spare
 In this Wiki we will explain:
 * [Features](https://github.com/johannschwabe/ASEv3/wiki/Features)
 * [Setup](https://github.com/johannschwabe/ASEv3/wiki/Setup)
-* [Implementation details]((https://github.com/johannschwabe/ASEv3/wiki/Implementation-details)
-* [Extension possibilities]((https://github.com/johannschwabe/ASEv3/wiki/Extension-possibilities)
+* [Implementation details](https://github.com/johannschwabe/ASEv3/wiki/Implementation-details)
+* [Extension possibilities](https://github.com/johannschwabe/ASEv3/wiki/Extension-possibilities)
