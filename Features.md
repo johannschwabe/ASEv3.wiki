@@ -6,6 +6,7 @@ To make the map as expressiv as possible while not cluttering it we give the use
 * markers
 * heat map
 * neighbourhood borders
+
 on and off.
 Additionally he can decide on wether he wants to show the AirBnBs or the Properties. unfortunately both is not possible due to performance issues. This is to be implemented in future updates.
 For the heat map the user can customise the visualisation radius of the datapoints. 
