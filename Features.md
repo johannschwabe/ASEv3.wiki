@@ -8,6 +8,15 @@ To make the map as expressiv as possible while not cluttering it we give the use
 * neighbourhood borders
 
 on and off.
+
 Additionally he can decide on wether he wants to show the AirBnBs or the Properties. unfortunately both is not possible due to performance issues. This is to be implemented in future updates.
 For the heat map the user can customise the visualisation radius of the datapoints. 
+
+With all these options the user can find an area that he considers profitable. But to be able to find a specific property, more detailed information is needed. To get this, the user can click on a property marker. This will open another panel with more detailed information about this property or AirBnB.
+
+## Property detail
+![property-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail.png)
+
+## AirBnB detail
+![AirBnB-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/AirBnB-detail.png)
 
