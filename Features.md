@@ -12,15 +12,15 @@ For the heat map, users can customise the visualisation radius of the data point
 
 Using these options, the user can find an area that he considers interesting. But to be able to find a specific property, more detailed information is needed. To get this, the user can click on a property marker. Since both datasets contain a large number of properties, marker clustering is applied in order to reduce clutter on the map. Clicking a marker cluster will zoom in, revealing the properties belonging to the cluster. Clicking a marker will then open another panel with more detailed information about the respective property or AirBnB.
 
-## Property detail
+## Property Detail View
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail-1.png" alt="detail-1" width="350"/>
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail-2.png" alt="detail-2" width="350"/>
 
-The property detail page shows all the information prospective buyers may want to know: Most prominently, the location and price. Additionally, we also show our computed overall rating, as well as a comparison between the estimated market price and the actual sale price. Also, the neighbourhood is given a rating based on its Airbnbs and the estimated break-even duration is computed.
+The property detail view shows all the information prospective buyers may want to know: Most prominently, the location and price. Also, since buyers would most likely want to know how the property looks from the outside, we use Google's StreetView API to show outside a picture of the outside of each property. Additionally, we also show our computed overall rating, as well as a comparison between the estimated market price and the actual sale price. Also, the neighbourhood is given a rating based on its Airbnbs and the estimated break-even duration is computed.
 
 Below, detailed property information is shown. Lastly, this detail view includes an interactive break-even calculator where users can enter their own pricing, occupancy and mortgage information in order to create a custom break-even calculation.
 
-## AirBnB detail
+## Airbnb Detail View
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/AirBnB-detail.png" alt="airbnb-detail" width="350"/>
 
-
+The Airbnb detail view shows all relevant information for a selected Airbnb, such as location, type, pricing, and availability, as well as some host information. Since Airbnb does not provide a public API for retrieving additional information (e.g. the host's profile picture), randomized placeholder images were used.
