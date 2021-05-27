@@ -31,3 +31,9 @@ The Airbnb detail view shows all relevant information for a selected Airbnb, suc
 The table view option provides an alternative way for prospective buyers to find highly rated properties for sale. It is accessed using the table button in the top right corner. Clicking it opens a dialog containing a table with all properties' ratings, as well as some basic information. Users may sort this table by either price or rating to find a property that is of interest. If a suitable property is found, clicking the corresponding row will show the property on the map and open the corresponding detail view pane, identical to if the property was clicked on the map.
 
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/table-view.png" alt="table-view"/>
+
+## Future Development
+Some possible extensions could be made in order to expand the application's feature set and make it more useful:
+- Simultaneous visualization of both Airbnb and property data for easier cross-referencing
+- Allowing users to save their favorite properties and Airbnbs
+- Further performance improvements
