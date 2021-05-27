@@ -15,6 +15,8 @@ Using these options, the user can find an area that he considers interesting. Bu
 ## Property detail
 ![property-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail.png)
 
+The property detail page shows
+
 ## AirBnB detail
 ![AirBnB-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/AirBnB-detail.png)
 
