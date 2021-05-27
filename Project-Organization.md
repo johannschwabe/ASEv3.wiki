@@ -7,4 +7,3 @@ To organize our project according to the Scrum methodology, we opted to use **Tr
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/trello-frontend.png" alt="trello-frontend" width="800"/>
 
 ## Development Timeline
-
