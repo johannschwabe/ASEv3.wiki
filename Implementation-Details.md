@@ -23,4 +23,4 @@ On every commit to master/main & Dev and every Pullrequest every microservice wa
 Executing the test using Github actions was fairly straight forward. Configuring Sonarcloud was not. Maybe it was our choice of a monolithic Git repository containing all micro services that made it difficult. But we got it working well enough for it to be useful.
 
 **Automatic deployment**
-Github Action did most of the heavy lifting here too: after building the docker containers they just have to be sent to a server to be hosted. But unfortunately we did not have a server. But having the compiled docker containers is already a big step in the way to a full autonomous deployment.
+Github Action did most of the heavy lifting here too: after building the docker containers they just have to be sent to a server to be deployed. Additionally they are send to docker-hub. But unfortunately we did not have a server. But having the compiled docker containers is already a big step in the way to a full autonomous deployment
