@@ -1,8 +1,8 @@
 # Features
 ## Map Based Overview
-To get an overview over the AirBnBs and Sales a map is the natural way. Thus our application resolves around this map. 
+To get an overview over the Airbnbs and properties for sale in NYC, a map is the natural way. Thus, our application resolves around this map view: 
 ![Overview](https://github.com/johannschwabe/ASEv3/blob/main/wiki/overview.png)
-To make the map as expressive as possible while not cluttering it, we give users the possibility to customise it to fit their needs. Using the settings menu (toggled using the menu button in the top right corner), the user can toggle:
+To make the map as expressive as possible without cluttering it, we give users the possibility to customise it to fit their needs. Using the settings menu (toggled using the menu button in the top right corner), the user can toggle:
 * Markers
 * Heat map
 * Neighbourhood borders
