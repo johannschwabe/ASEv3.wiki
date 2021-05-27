@@ -37,3 +37,4 @@ Some possible extensions could be made in order to expand the application's feat
 - Simultaneous visualization of both Airbnb and property data for easier cross-referencing
 - Allowing users to save their favorite properties and Airbnbs
 - Further performance improvements
+Also, for actual real-world applicability of the application, both sales and Airbnb data would have to be scraped from the corresponding live websites, since we currently use past sales data as our for-sale properties.
