@@ -13,7 +13,8 @@ For the heat map, users can customise the visualisation radius of the data point
 Using these options, the user can find an area that he considers interesting. But to be able to find a specific property, more detailed information is needed. To get this, the user can click on a property marker. Since both datasets contain a large number of properties, marker clustering is applied in order to reduce clutter on the map. Clicking a marker cluster will zoom in, revealing the properties belonging to the cluster. Clicking a marker will then open another panel with more detailed information about the respective property or AirBnB.
 
 ## Property detail
-![property-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail.png)
+![property-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail-1.png)
+![property-detail](https://github.com/johannschwabe/ASEv3/blob/main/wiki/Property-detail-2.png)
 
 The property detail page shows
 
