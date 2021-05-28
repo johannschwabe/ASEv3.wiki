@@ -55,3 +55,7 @@ These services are running in 6 separate docker containers:
    
 
  - `airbnbdb` - The database containing all airbnb data.
+
+### Request Diagram
+
+<img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/request-diagram.png" alt="request-diagram" width="800"/>
