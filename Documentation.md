@@ -48,6 +48,18 @@ The forntend is built with VueJS and Quasar and the source code is structured as
 
 ## Backend
 
+- `main`       - The application logic and resources.
 
 
+  - `java`     - The application logic.
+    - `communication` - Helper classes that handle all communication with the two APIs.
+    - `entity` - Classes for objects that are passed on through the API to the frontend.
+    - `graphql` - Implementation of the GraphQL API.
+    - `service` - The classes handeling the business logic.
+    - `BackendApplication.java` - The entrypoint of the application.
 
+
+  - `resources` - Contains the application properties for the Spring Boot application and the GraphQL schema.
+
+
+- `test`       - The unit tests of the application. Tested are only functions that do not call an API.
