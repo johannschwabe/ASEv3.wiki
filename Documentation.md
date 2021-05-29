@@ -38,14 +38,13 @@ The forntend is built with VueJS and Quasar and the source code is structured as
 - `test`       - Here are the test files containing the unit tests.
 
 
+- `App.vue`    - The top level Vue component.
+
+
 - `main.js`    - The Entry point of the application.
 
 
 - `quasar.js`  - Initializes the Quasar framework.
-
-
-- `App.vue`    - The top level Vue component.
-
 
 ## Backend
 
