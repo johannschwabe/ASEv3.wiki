@@ -75,7 +75,7 @@ The airbnb API is built with Spring Boot and GraphQL and is structured as follow
 
 
   - `java`     - The application logic.
-    - `entity` - Classes for objects that are passed on through the API to the backend.
+    - `entity` - Classes that represent tables in the database.
     - `graphql` - Implementation of the GraphQL API.
     - `repository` - The repositories handeling the communication with the database.
     - `util`   - Utility functions. 
@@ -96,7 +96,7 @@ The sales API is built with Spring Boot and GraphQL and is structured as follows
 
 
   - `java`     - The application logic.
-    - `entity` - Classes for objects that are passed on through the API to the backend.
+    - `entity` - Classes that represent tables in the database.
     - `graphql` - Implementation of the GraphQL API.
     - `repository` - The repositories handeling the communication with the database.
     - `SalesApiApplication.java` - The entrypoint of the application.
