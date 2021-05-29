@@ -5,8 +5,9 @@ In this Wiki we will explain:
 * [Documentation](https://github.com/johannschwabe/ASEv3/wiki/Documentation)
 * [Features](https://github.com/johannschwabe/ASEv3/wiki/Features)
 * [Implementation details](https://github.com/johannschwabe/ASEv3/wiki/Implementation-details)
+* [Project Organization](https://github.com/johannschwabe/ASEv3/wiki/Project-Organization)
 * [Setup](https://github.com/johannschwabe/ASEv3/wiki/Setup)
-* [Extension possibilities](https://github.com/johannschwabe/ASEv3/wiki/Extension-possibilities)
+* [Testing and CI](https://github.com/johannschwabe/ASEv3/wiki/Testing-and-CI)
 
 ## Teaser Video
 
