@@ -87,3 +87,22 @@ The airbnb API is built with Spring Boot and GraphQL and is structured as follow
 
 - `test`       - The unit tests of the application.
 
+## Sales API
+
+The sales API is built with Spring Boot and GraphQL and is structured as follows:
+
+
+- `main`       - The application logic and resources.
+
+
+  - `java`     - The application logic.
+    - `entity` - Classes for objects that are passed on through the API to the backend.
+    - `graphql` - Implementation of the GraphQL API.
+    - `repository` - The repositories handeling the communication with the database.
+    - `SalesApiApplication.java` - The entrypoint of the application.
+
+
+  - `resources` - Contains the application properties for the Spring Boot application and the GraphQL schema.
+
+
+- `test`       - The unit tests of the application.
