@@ -48,6 +48,8 @@ The forntend is built with VueJS and Quasar and the source code is structured as
 
 ## Backend
 
+The backend is built with Spring Boot and GraphQL and is structured as follows:
+
 - `main`       - The application logic and resources.
 
 
@@ -63,3 +65,25 @@ The forntend is built with VueJS and Quasar and the source code is structured as
 
 
 - `test`       - The unit tests of the application. Tested are only functions that do not call an API.
+
+## Airbnb API
+
+The airbnb API is built with Spring Boot and GraphQL and is structured as follows:
+
+
+- `main`       - The application logic and resources.
+
+
+  - `java`     - The application logic.
+    - `entity` - Classes for objects that are passed on through the API to the backend.
+    - `graphql` - Implementation of the GraphQL API.
+    - `repository` - The repositories handeling the communication with the database.
+    - `util`   - Utility functions. 
+    - `AirbnbApiApplication.java` - The entrypoint of the application.
+
+
+  - `resources` - Contains the application properties for the Spring Boot application and the GraphQL schema.
+
+
+- `test`       - The unit tests of the application.
+
