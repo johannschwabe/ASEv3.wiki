@@ -7,7 +7,7 @@ To organize our project according to the Scrum methodology, we opted to use **Tr
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/trello-frontend.png" alt="trello-frontend" width="800"/>
 
 ## Branching Style
-To ensure that only working & tested code is merged into the main branch, every feature was implemented on a feature branch. When implemented, a Pull-request was opened and reviewed by at least one other team member. Additionally the Sonarcloud bot & the Github Action added their feedback as well. This worked well, many issues were commented on in PRs proving their importance.
+To ensure that only working & tested code is merged into the main branch, every feature was implemented on a feature branch. When implemented, a Pull-request was opened and reviewed by at least one other team member. Additionally the Sonarcloud bot & the Github Action added their feedback as well. This worked well, many issues were commented on in PRs proving their importance. Unfortunately, this style was not always possible: to debug the CICD pipeline, direct commits to the main branch were necessary. But as no code was added there, the risk for the project was limited.
 
 ## Development Tools
 The most important development tool used by all of us was Intelij and Webstorm. These IDEs for Java & Javascript respectively are fantastic. their integration with git simplifies merging branches and keeping track of branches. They can even be used to edit databases. Additionally, together with a linter they ensured that a shared coding style was used: same number of spaces per tab, same variable & function naming schema. For API testing and debugging we relied on Postman.
