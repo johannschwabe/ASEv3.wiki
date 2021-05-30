@@ -55,7 +55,8 @@ The source code is structured as follows:
 
 The [backend](https://github.com/johannschwabe/ASEv3/tree/main/backend) is built with Spring Boot and GraphQL.
 We chose GraphQL, because we wanted to use a modern technology we never used before.
-Spring Boot was an easy choice, because we used it before and it makes it very easy to setup GraphQL.
+Spring Boot was an easy choice, because we used it before and it makes it very easy to setup a backend service that just works.
+It also works well with GraphQL.
 
 
 The GraphQL API is documented [here](https://github.com/johannschwabe/ASEv3/tree/main/backend).
