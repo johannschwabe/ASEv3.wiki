@@ -14,5 +14,8 @@ The most important development tool used by all of us was Intelij and Webstorm. 
 
 ## Development Timeline
 By setting a start and expected end-date to to cards in Trello, we could always monitor how far ahead/behind we were. The timeline was a bit optimistic and we got behind a bit in the end. But as the deadline gets closer, everyone gets more efficient :).
+
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/Frontend-timeline.png" alt="trello-frontend-timeline" width="800"/>
+<img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/Backend-timeline.png" alt="trello-backend-timeline" width="800"/>
+<img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/General-timeline.png" alt="trello-general-timeline" width="800"/>
   
