@@ -8,7 +8,12 @@ No PR was approved, if there were any function documentations missing.
 
 ## Frontend
 
-The forntend is built with VueJS and Quasar and the source code is structured as follows:
+The [frontend](https://github.com/johannschwabe/ASEv3/tree/main/frontend) is built with VueJS and Quasar.
+We chose VueJS, because it is a modern solution and we are all familiar with it.
+Some of us also worked with Quasar projects before, and it makes it fast and easy to build simple VueJS application.
+
+
+The source code is structured as follows:
 
 - `asssets`    - Contains the logo of the allplication.
 
@@ -48,7 +53,15 @@ The forntend is built with VueJS and Quasar and the source code is structured as
 
 ## Backend
 
-The backend is built with Spring Boot and GraphQL and is structured as follows:
+The [backend](https://github.com/johannschwabe/ASEv3/tree/main/backend) is built with Spring Boot and GraphQL.
+We chose GraphQL, because we wanted to use a modern technology we never used before.
+Spring Boot was an easy choice, because we used it before and it makes it very easy to setup GraphQL.
+
+
+The GraphQL API is documented [here](https://github.com/johannschwabe/ASEv3/tree/main/backend).
+
+
+The source code is structured as follows:
 
 - `main`       - The application logic and resources.
 
@@ -68,7 +81,15 @@ The backend is built with Spring Boot and GraphQL and is structured as follows:
 
 ## Airbnb API
 
-The airbnb API is built with Spring Boot and GraphQL and is structured as follows:
+The [airbnb API](https://github.com/johannschwabe/ASEv3/tree/main/airbnb-api) is built with Spring Boot and GraphQL.
+For the API services, Spring Boot and Java makes it very easy to query databases without using SQL.
+This is another important factor for our choice.
+
+
+The GraphQL API is documented [here](https://github.com/johannschwabe/ASEv3/tree/main/airbnb-api).
+
+
+The source code is structured as follows:
 
 
 - `main`       - The application logic and resources.
@@ -89,8 +110,15 @@ The airbnb API is built with Spring Boot and GraphQL and is structured as follow
 
 ## Sales API
 
-The sales API is built with Spring Boot and GraphQL and is structured as follows:
+The [sales API](https://github.com/johannschwabe/ASEv3/tree/main/sales-api) is built with Spring Boot and GraphQL.
+For the API services, Spring Boot and Java makes it very easy to query databases without using SQL.
+This is another important factor for our choice.
 
+
+The GraphQL API is documented [here](https://github.com/johannschwabe/ASEv3/tree/main/sales-api).
+
+
+The source code is structured as follows:
 
 - `main`       - The application logic and resources.
 
