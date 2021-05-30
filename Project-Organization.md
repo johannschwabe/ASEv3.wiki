@@ -6,4 +6,10 @@ To organize our project according to the Scrum methodology, we opted to use **Tr
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/trello-backend.png" alt="trello-backend" width="800"/>
 <img src="https://github.com/johannschwabe/ASEv3/blob/main/wiki/trello-frontend.png" alt="trello-frontend" width="800"/>
 
+## Branching Style
+To ensure that only working & tested code is merged into the main branch, every feature was implemented on a feature branch. When implemented, a Pull-request was opened and reviewed by at least one other team member. This worked well, many issues were commented on in PRs proving their importance.
+
+## Development Tools
+The most important development tool used by all of us was Intelij and Webstorm. These IDEs for Java & Javascript respectively are fantastic. their integration with git simplifies merging branches and keeping track of branches. They can even be used to edit databases. Additionally, together with a linter they ensured that a shared coding style was used: same number of spaces per tab, same variable & function naming schema. For API testing and debugging we relied on Postman.
+
 ## Development Timeline
