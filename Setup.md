@@ -15,7 +15,7 @@ Make sure Docker is running.
 2. Add the ``.env.local`` file, containing the Google Maps API key to the sub-folder ``frontend`` (already done in the submitted zip).
 
 
-3. Open the folder (``ASEv3`` or ``ASEv3-main``) in your Terminal or Command Prompt.
+3. Open the folder (``ASEv3``, ``ASEv3-1.0`` or similar) in your Terminal or Command Prompt.
 
 
 4. Run ``scripts/build.sh`` (or for macOS: ``sh scripts/build.sh``) and wait until all services started.
