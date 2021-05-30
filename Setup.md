@@ -12,7 +12,7 @@ Make sure Docker is running.
 1. Clone or download the code.
 
 
-2. Add the ``.env.local`` file, containing the Google Maps API key to the sub-folder ``frontend``.
+2. Add the ``.env.local`` file, containing the Google Maps API key to the sub-folder ``frontend`` (already done in the submitted zip).
 
 
 3. Open the folder (``ASEv3`` or ``ASEv3-main``) in your Terminal or Command Prompt.
@@ -33,7 +33,7 @@ Make sure Docker is running.
 6. Quit the application (ctrl + C).
 
 
-7. Restart the application by running ``docker compose up``.
+7. Restart the application by running ``docker-compose up``.
 
 
 8. Open the Web-App in your browser (http://localhost:8181).
