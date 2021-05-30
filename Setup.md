@@ -41,3 +41,4 @@ Make sure Docker is running.
 *It is possible, after starting the application (in step 4), that some services
 ('airbnbapi', 'salesapi') crash. This is no problem as long as the two database-services
 ('airbnbdb', 'salesdb') are running. You have to restart the application (in step 6 and 7) anyways.*
+*The current setup is expected to run on the local host only*
